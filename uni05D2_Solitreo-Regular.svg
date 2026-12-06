@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="-100 0 931 1000">
+  <g transform="matrix(1 0 0 -1 0 800)">
+   <path fill="currentColor"
+d="M476 -51q-25 0 -55.5 11l-61 22t-56.5 11q-20 0 -50.5 -10t-62.5 -20t-58 -10q-62 0 -112.5 17.5t-80 40t-29.5 36.5q0 13 14 13q24 0 45.5 -9.5t46.5 -19t59 -9.5q43 0 77 11t65 22.5t62 11.5q34 0 71 -13t72 -26.5t63 -13.5q39 0 67.5 21t46.5 55.5t26.5 76t8.5 81.5
+q0 23 14.5 35.5t37.5 17.5t48 5q11 0 19 -6t8 -19q0 -57 -23.5 -115.5t-64 -107.5t-91.5 -79t-106 -30z" />
+  </g>
+
+</svg>
