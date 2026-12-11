@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   inkscape:version="1.0rc1 (09960d6f05, 2020-04-09)"
+   sodipodi:docname="uni05DE_Ashkenazi-Hebrew-Regular.svg"
+   id="svg6"
+   viewBox="-10 0 687 1000"
+   version="1.1">
+  <metadata
+     id="metadata12">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     inkscape:current-layer="g4"
+     inkscape:window-maximized="0"
+     inkscape:window-y="80"
+     inkscape:window-x="122"
+     inkscape:cy="316.50282"
+     inkscape:cx="-291.59309"
+     inkscape:zoom="0.28"
+     showgrid="false"
+     id="namedview8"
+     inkscape:window-height="480"
+     inkscape:window-width="877"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     guidetolerance="10"
+     gridtolerance="10"
+     objecttolerance="10"
+     borderopacity="1"
+     bordercolor="#666666"
+     pagecolor="#ffffff" />
+  <g
+     id="g4"
+     transform="matrix(1 0 0 -1 0 800)">
+    <path
+       sodipodi:nodetypes="cssccsscscscscsccccccccccsccsccccc"
+       inkscape:connector-curvature="0"
+       id="path2"
+       d="M 106,25 C 96.666667,-2.3333333 82.333333,-6.3333333 63,13 c -4,4 -6,16.333333 -6,37 0,9.333333 2.5,31 7.5,65 39.76596,180.32936 74.23975,329.33881 111,477 6.33333,33.33333 9.5,59 9.5,77 0,21.33333 5.66667,32 17,32 7.33333,0 17.81067,-6.4614 31.432,-19.3842 7.78701,-7.42651 10.65998,-17.169 12.5436,-26.64391 1.4332,-7.20928 2.29363,-14.26365 4.31011,-20.02501 47.74694,-134.80103 113.16732,-321.98639 176.97871,-501.10809 7.11591,-19.97471 14.21181,-55.001438 21.26096,-74.691771 2.97501,14.812413 8.44723,53.872891 11.09719,68.902851 16.04516,91.00444 24.14362,160.71062 38.01167,243.05787 4.70652,27.76437 9.81097,55.54841 15.2561,83.38237 5.01535,25.63705 10.31974,51.31646 15.86844,77.06188 5.55052,24.74866 11.48709,48.98001 17.37576,73.24686 6.22426,25.63802 12.4538,50.78777 19.68214,74.34106 1.4177,4.44359 3.09303,8.6148 5.10224,12.19096 4.01799,5.48786 13.14167,9.03315 19.84188,9.56756 5.29191,0.34667 10.61081,-0.82531 14.96503,-3.53375 4.51407,-2.915 9.57114,-8.25687 10.25265,-14.48921 1.78512,-8.51341 -1.26053,-16.22542 -3.58206,-23.66316 -3.08413,-9.88482 -6.02352,-19.55416 -8.64771,-29.19506 C 576.98824,524.74342 564.28953,462.09248 547.14923,366.32049 540.19539,321.4784 532.27227,274.12627 524.58708,228.13376 518.57132,192.13204 512.70134,156.96341 507.55616,124.48387 502.60055,93.33417 496.92364,61.634216 488,27 488.66667,6.3333333 470.86591,-4 444.69924,-4 437.53257,-4 427.90757,7.6666667 415.82424,31 350.63695,227.23644 270.94568,438.0135 218.47462,600.42385 186.02276,454.53611 167.88845,363.46946 130.26269,219.5 114.92936,150.5 106.5,107.33333 107.5,90 109.83333,58 109.33333,36.333333 106,25 Z"
+       fill="currentColor" />
+  </g>
+</svg>
