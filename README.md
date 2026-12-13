@@ -8,7 +8,8 @@ Also Official Aramaic Font of writing around 330-260 BCE preserved in Israel and
 Also Ancient Aramaic Font with Ancient Aramaic artistic influences (cca. 700-550 BCE) 
 Also Imperial Aramaic Font with Early Imperial Aramaic artistic influences (cca. 950-650 BCE)
 +
-![Sample](https://github.com/BeitDina/Ashkenazi-Hebrew/blob/21cd4769c0c6c9d630f96982be416d88d2928c1b/Documentation/TOPN_080_13122026_040226.jpg)
+![Sample](https://github.com/BeitDina/Ashkenazi-Hebrew/blob/2e2d2971e1ed7b008672ce16bbc60bf76a992129/Documentation/TOPN_085_13122026_164137.jpg)
+![Sample](https://github.com/BeitDina/Ashkenazi-Hebrew/blob/2e2d2971e1ed7b008672ce16bbc60bf76a992129/Documentation/TOPN_086_13122026_164210.jpg)
 ![Sample](https://github.com/BeitDina/Ashkenazi-Hebrew/blob/21cd4769c0c6c9d630f96982be416d88d2928c1b/Documentation/TOPN_081_13122026_040324.jpg)
 ![Sample](https://github.com/BeitDina/Ashkenazi-Hebrew/blob/21cd4769c0c6c9d630f96982be416d88d2928c1b/Documentation/TOPN_082_13122026_041518.jpg)
 +
