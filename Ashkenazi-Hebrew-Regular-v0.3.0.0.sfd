@@ -25,7 +25,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1490077942
-ModificationTime: 1797000648
+ModificationTime: 1797128732
 PfmFamily: 81
 TTFWeight: 400
 TTFWidth: 5
@@ -4177,8 +4177,8 @@ ShortTable: maxp 16
 EndShort
 LangName: 1033 "Ashkenazi-Hebrew Font Copyright (C) 2026 The BeitDina.NET Team (https://github.com/BeitDina/Solitreo-Hebrew) and Copyright (C) 2019 The Solitreo Project Authors (https://github.com/ladinoprojects/solitreo), +AAoA-and Copyleft: +AAoA-Copyright (C) 2026 The BeitDina Team (https://github.com/beitdina/nabataean-aramic+AAoA-Samaritan-Aramaic Font with Early Imperial Aramaic artistic influences from Petra. (cca. 920-270 BCE). +AAoA-Nabataean-Aramaic Font with Proto-Sianitic and Nabataean-Aramaic artistic influences from Sinai, Syria and Israel..+AAoA-Official Aramaic Font of writing around 330-260 BCE preserved in Israel and Levanon, with Official Aramaic artistic influences. +AAoA-Ancient Aramaic Font with Ancient Aramaic artistic influences (cca. 700-550 BCE) +AAoA-Imperial Aramaic Font with Early Imperial Aramaic artistic influences (cca. 950-650 BCE)+AAoA-Created with FontForge 20230101 at Fri Jul 24 05:03:14 2026 by Florin Ciprian Bodin aka orynider @ github.com/beitdina/early-aramaic original based on Cardo with SIL Open Font License, and some glyphs based on (C) 2022 The Noto Project Authors (https://github.com/notofonts/hebrew) published under Sil-OFL (no credit is required).+AAoA-and some portions of font metrics are based on GNU-GPL version and MIT License of Keter Aram Tzova by Yoram Knat +AAoA-who used Hebrew OpenType Layout logic copyright (c) 2003 & 2007, Ralph Hancock & John Hudson. +AAoA-This layout logic for Biblical Hebrew is open source software under the MIT License; for details  contact copyright holders at <license@tiro.com>, +AAoA-Some syriac glyphs are under Copyright 2022 by The Noto Project Authors (https://github.com/notofonts/syriac)+AAoACgAA-This Font Software is licensed under the SIL Open Font License, Version 1.1.+AAoA-This license is copied below, and is also available with a FAQ at:+AAoA-https://openfontlicense.org" "" "Regular" "" "" "0.0.4.0.0" "" "" "BeitDina.NET" "Bodin Florin Ciprian for the Hashmonian Hebrew Consonants, other glyphs by Noto Project Authors, and the Basic Latin Glyphs may be based on: Nathan Gross, Bryan Kirschen, Binghamton University" "" "https://BeitDina.NET" "https://documentingjudeospanish.com/" "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL" "https://scripts.sil.org/OFL" "" "" "Regular"
 GaspTable: 1 65535 15 1
-OtfFeatName: 'ss02' 1033 "Alternates: Hebrew"
 OtfFeatName: 'ss01' 1033 "Alternate letters"
+OtfFeatName: 'ss02' 1033 "Alternates: Hebrew"
 Encoding: UnicodeBmp
 Compacted: 1
 UnicodeInterp: none
@@ -4186,7 +4186,7 @@ NameList: AGL For New Fonts
 DisplaySize: -72
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 559 13 4
+WinInfo: 0 13 6
 BeginPrivate: 3
 BlueShift 1 7
 StemSnapV 32 [31 36 42 48 59 66 78 85 92 102]
@@ -17822,7 +17822,7 @@ EndChar
 
 StartChar: dotlessi
 Encoding: 305 305 154
-Width: 238
+Width: 254
 GlyphClass: 2
 Flags: W
 HStem: 471 20G<146 160.5>
@@ -17884,7 +17884,6 @@ SplineSet
  131 133 131 133 105 46 c 0,19,20
  90 -4 90 -4 62 -4 c 0,0,1
 EndSplineSet
-Validated: 513
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" space dx=160 dy=0 dh=160 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB43 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E3 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -17911,7 +17910,7 @@ EndChar
 
 StartChar: iacute
 Encoding: 237 237 155
-Width: 238
+Width: 254
 GlyphClass: 2
 Flags: W
 HStem: 471 20G<146 160.5> 532 190
@@ -17933,7 +17932,6 @@ LayerCount: 2
 Fore
 Refer: 154 305 N 1 0 0 1 0 0 3
 Refer: 456 180 N 1 0 0 1 74 -30 2
-Validated: 513
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" space dx=160 dy=0 dh=160 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB43 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E3 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -17960,7 +17958,7 @@ EndChar
 
 StartChar: icircumflex
 Encoding: 238 238 156
-Width: 238
+Width: 254
 GlyphClass: 2
 Flags: W
 HStem: 471 20G<146 160.5> 526 180
@@ -17982,7 +17980,6 @@ LayerCount: 2
 Fore
 Refer: 154 305 N 1 0 0 1 0 0 3
 Refer: 458 710 S 1 0 0 1 -38 -30 2
-Validated: 513
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" space dx=160 dy=0 dh=160 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB43 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E3 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -18009,7 +18006,7 @@ EndChar
 
 StartChar: idieresis
 Encoding: 239 239 157
-Width: 238
+Width: 254
 GlyphClass: 2
 Flags: W
 HStem: 471 20G<146 160.5> 554 126<87.165 125.136 237.191 275.706>
@@ -18021,7 +18018,6 @@ LayerCount: 2
 Fore
 Refer: 154 305 N 1 0 0 1 0 0 3
 Refer: 453 168 N 1 0 0 1 -23 0 2
-Validated: 513
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" space dx=160 dy=0 dh=160 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB43 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E3 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -18048,7 +18044,7 @@ EndChar
 
 StartChar: igrave
 Encoding: 236 236 158
-Width: 238
+Width: 254
 GlyphClass: 2
 Flags: W
 HStem: 471 20G<146 160.5> 529 186
@@ -18070,7 +18066,6 @@ LayerCount: 2
 Fore
 Refer: 154 305 N 1 0 0 1 0 0 3
 Refer: 455 96 N 1 0 0 1 46 10 2
-Validated: 513
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" space dx=160 dy=0 dh=160 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB43 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E3 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -18134,7 +18129,7 @@ EndChar
 
 StartChar: imacron
 Encoding: 299 299 160
-Width: 238
+Width: 254
 GlyphClass: 2
 Flags: W
 HStem: 471 20G<146 160.5> 530 62<47.7344 318.878> 537 47.5<45.1094 179.482 185.549 321.823>
@@ -18146,7 +18141,6 @@ LayerCount: 2
 Fore
 Refer: 154 305 N 1 0 0 1 0 0 3
 Refer: 463 175 N 1 0 0 1 -21 0 2
-Validated: 513
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" space dx=160 dy=0 dh=160 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB43 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E3 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -19800,7 +19794,7 @@ EndChar
 
 StartChar: eng
 Encoding: 331 331 177
-Width: 533
+Width: 509
 GlyphClass: 1
 Flags: W
 HStem: 393 98<342.298 402.2>
@@ -19908,7 +19902,6 @@ SplineSet
  102 12 102 12 92.5 3.5 c 128,-1,59
  83 -5 83 -5 76 -5 c 0,0,1
 EndSplineSet
-Validated: 513
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" space dx=160 dy=0 dh=160 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB43 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E3 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -25151,11 +25144,11 @@ VStem: 360 102<244.894 323.621>
 AnchorPoint: "Anchor-4" 117 140 basechar 0
 AnchorPoint: "Anchor-3" 57 281 basechar 0
 AnchorPoint: "Anchor-2" 193 0 basechar 0
-AnchorPoint: "Anchor-0" 208 401 basechar 0
+AnchorPoint: "Anchor-0" 96 485 basechar 0
 LayerCount: 2
 Fore
 Refer: 236 1489 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 411 -200 2
+Refer: 415 1468 N 1 0 0 1 299 -116 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05F3 dx=-200 dy=0 dh=-200 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05D7 dx=40 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB34 dx=40 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -25486,16 +25479,16 @@ Encoding: 64306 64306 239
 Width: 598
 GlyphClass: 2
 Flags: W
-HStem: 112 104<338.047 403.953>
-VStem: 320 102<124.894 203.621>
+HStem: 230 47<319.22 352.781> 472 79.5<408.133 436.493> 504 21G<387.5 406.167> 521 44<210.813 355.837>
+VStem: 30.2812 54.541<167.83 406.385> 312 48<236.704 269.781> 332.357 42.5<623.145 770.997> 374.5 71.5<475.383 503.469>
 AnchorPoint: "Anchor-4" 461 140 basechar 0
-AnchorPoint: "Anchor-3" 253 173 basechar 0
+AnchorPoint: "Anchor-3" 217 265 basechar 0
 AnchorPoint: "Anchor-2" 464 0 basechar 0
 AnchorPoint: "Anchor-0" 748 372 basechar 0
 LayerCount: 2
 Fore
-Refer: 238 1490 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 371 -320 2
+Refer: 238 1490 S 1 0 0 1 0 0 3
+Refer: 415 1468 N 1 0 0 1 335 -228 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=130 dy=0 dh=130 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05DD dx=60 dy=0 dh=60 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05EA dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -25785,16 +25778,16 @@ Encoding: 64307 64307 241
 Width: 562
 GlyphClass: 2
 Flags: W
-HStem: 201 104<331.047 396.953> 348.541 48.502<105.712 165.389>
-VStem: 87.6416 52.5664<490.457 665.438> 103.001 44.9922<470.942 665.127> 313 102<213.894 292.621> 637.571 39.5352<-10.5703 120.595>
-AnchorPoint: "Anchor-4" 0 189 basechar 0
+HStem: 60.9727 33.9443<231.084 363.475> 71.3887 61.3291<152.886 185.1> 247 47<232.22 265.781>
+VStem: 213.661 38.8506<-97.9464 16.8172> 225 48<253.704 286.781> 481.248 49.873<182.481 370.744>
+AnchorPoint: "Anchor-4" 108 241 basechar 0
 AnchorPoint: "Anchor-3" 30 381 basechar 0
 AnchorPoint: "Anchor-2" 139 0 basechar 0
 AnchorPoint: "Anchor-0" 233 458 basechar 0
 LayerCount: 2
 Fore
 Refer: 240 1491 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 364 -231 2
+Refer: 415 1468 N 1 0 0 1 248 -211 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" space dx=160 dy=0 dh=160 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB43 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E3 dx=340 dy=0 dh=340 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -26155,8 +26148,8 @@ Encoding: 64308 64308 243
 Width: 563
 GlyphClass: 2
 Flags: W
-HStem: 182 104<501.047 566.953> 490.385 30.7168<299.156 688.129>
-VStem: 357.41 38.7266<7.73357 257.589> 378.511 33.3232<296.977 465.927> 483 102<194.894 273.621> 681.628 37.3134<197.008 399.851 400.697 492.383> 699.156 34.332<10.8223 207.019 522.488 556.742>
+HStem: 212 47<286.22 319.781> 550 33.5<120 438.464>
+VStem: 118 57<0 106.233> 125.972 52.0283<115.252 336> 279 48<218.704 251.781> 473 50<251.995 524.109>
 AnchorPoint: "Anchor-4" 278 182 basechar 0
 AnchorPoint: "Anchor-3" 135 100 basechar 0
 AnchorPoint: "Anchor-2" 289 0 basechar 0
@@ -26164,7 +26157,7 @@ AnchorPoint: "Anchor-0" 474 315 basechar 0
 LayerCount: 2
 Fore
 Refer: 242 1492 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 534 -250 2
+Refer: 415 1468 S 1 0 0 1 302 -246 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E2 dx=-60 dy=0 dh=-60 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05D7 dx=-40 dy=0 dh=-40 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -27425,8 +27418,8 @@ Encoding: 64312 64312 251
 Width: 551
 GlyphClass: 2
 Flags: W
-HStem: -16.0537 29.418<245.757 273.634> 128 104<339.047 404.953> 442.481 28.883<87.9148 148.691> 450.991 33.4042<443.512 559.105>
-VStem: 321 102<140.894 219.621>
+HStem: 230 47<284.22 317.781> 667.528 30.9424<423.129 480.373>
+VStem: 46 51.4863<102.56 290.644> 277 48<236.704 269.781> 458.778 49.2217<267.583 318.804>
 AnchorPoint: "Anchor-4" 229 164 basechar 0
 AnchorPoint: "Anchor-3" 25 226 basechar 0
 AnchorPoint: "Anchor-2" 168 0 basechar 0
@@ -27434,7 +27427,7 @@ AnchorPoint: "Anchor-0" 406 226 basechar 0
 LayerCount: 2
 Fore
 Refer: 250 1496 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 372 -304 2
+Refer: 415 1468 N 1 0 0 1 300 -228 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=60 dy=0 dh=60 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB30 dx=-60 dy=0 dh=-60 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB2F dx=-60 dy=0 dh=-60 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -28659,8 +28652,8 @@ Encoding: 64318 64318 262
 Width: 677
 GlyphClass: 2
 Flags: W
-HStem: 234 47<369.22 402.781> 453.115 93.3877<69.32 161.898> 508.991 60.3447<330.579 522.127> 521.123 41.2451<267.961 517.118>
-VStem: 201.772 40.5273<-85.7134 501.739> 362 48<240.704 273.781> 583.657 53.6631<83.203 369.934>
+HStem: 384 47<373.22 406.781>
+VStem: 63.7471 49<36.1861 167.883> 191.747 60.9756<518.892 590.87> 366 48<390.704 423.781>
 AnchorPoint: "Anchor-4" 229 160 basechar 0
 AnchorPoint: "Anchor-3" 213 352 basechar 0
 AnchorPoint: "Anchor-2" 153 0 basechar 0
@@ -28668,7 +28661,7 @@ AnchorPoint: "Anchor-0" 384 352 basechar 0
 LayerCount: 2
 Fore
 Refer: 261 1502 N 1 0 0 1 0 4 3
-Refer: 415 1468 N 1 0 0 1 385 -224 2
+Refer: 415 1468 S 1 0 0 1 389 -74 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05F3 dx=-200 dy=0 dh=-200 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB30 dx=-60 dy=0 dh=-60 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB2F dx=-60 dy=0 dh=-60 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -28877,8 +28870,8 @@ Encoding: 64320 64320 265
 Width: 317
 GlyphClass: 2
 Flags: W
-HStem: -13.7783 36.5811<48.3183 74.8428 77.8803 82.4713> 265 104<186.047 251.953> 599.484 49.8691<289.975 325.126>
-VStem: 168 102<277.894 356.621> 438.589 38.2926<101.475 416.82>
+HStem: 327 47<231.22 264.781>
+VStem: 86.1992 48.6699<532.881 605.848> 224 48<333.704 366.781>
 AnchorPoint: "Anchor-4" -25 233 basechar 0
 AnchorPoint: "Anchor-3" 0 189 basechar 0
 AnchorPoint: "Anchor-2" 55 0 basechar 0
@@ -28886,7 +28879,7 @@ AnchorPoint: "Anchor-0" 256 201 basechar 0
 LayerCount: 2
 Fore
 Refer: 264 1504 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 219 -167 2
+Refer: 415 1468 N 1 0 0 1 247 -131 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E405F3 dx=40 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB44 dx=40 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E4 dx=40 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -29030,16 +29023,16 @@ Encoding: 64321 64321 267
 Width: 537
 GlyphClass: 2
 Flags: W
-HStem: -50.4443 24.7031<132.01 377.342> 126 104<229.047 294.953> 618.295 27.8086<117.664 142.781>
-VStem: 140.322 25.6064<64.06 274.19> 211 102<138.894 217.621> 524.587 27.0518<240.872 507.768>
-AnchorPoint: "Anchor-4" 262 126 basechar 0
+HStem: 0 35<183.231 351.644> 272 47<254.22 287.781> 515 35<185.717 356.322>
+VStem: 35.5 41<152.455 397.263> 247 48<278.704 311.781> 457.5 42<149.257 402.729>
+AnchorPoint: "Anchor-4" 270 246 basechar 0
 AnchorPoint: "Anchor-3" 76 402 basechar 0
 AnchorPoint: "Anchor-2" 209 0 basechar 0
 AnchorPoint: "Anchor-0" 447 402 basechar 0
 LayerCount: 2
 Fore
 Refer: 266 1505 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 262 -306 2
+Refer: 415 1468 N 1 0 0 1 270 -186 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB43 dx=-50 dy=0 dh=-50 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E3 dx=-50 dy=0 dh=-50 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -29276,8 +29269,8 @@ Encoding: 64323 64323 270
 Width: 236
 GlyphClass: 2
 Flags: W
-HStem: -127.257 26.8164<108.608 265.623> 79 104<220.047 285.953> 259.971 7.56836<223.046 239.62> 569.785 39.0625<300.88 330.013>
-VStem: 202 102<91.8944 170.621> 415.262 31.7383<86.0014 384.213>
+HStem: 4.39355 22.6582<-36.7401 0.0658476> 233 47<169.22 202.781>
+VStem: -166.528 17.8135<499.399 527.116> -108.441 39.9404<408.35 450.461> 162 48<239.704 272.781>
 AnchorPoint: "Anchor-4" 154 441 basechar 0
 AnchorPoint: "Anchor-3" 96 653 basechar 0
 AnchorPoint: "Anchor-2" 178 0 basechar 0
@@ -29285,7 +29278,7 @@ AnchorPoint: "Anchor-0" 309 653 basechar 0
 LayerCount: 2
 Fore
 Refer: 269 1507 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 253 -353 2
+Refer: 415 1468 N 1 0 0 1 185 -225 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" quotedblbase dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" quotesinglbase dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -29402,9 +29395,9 @@ StartChar: uniFB44
 Encoding: 64324 64324 272
 Width: 526
 GlyphClass: 2
-Flags: HW
-HStem: 81 104<242.047 307.953> 254.675 20.8682<181.328 298.518> 264.27 7.56836<281.555 299.994> 574.443 39.0625<301.335 329.765>
-VStem: 32.5557 34.9121<-66.2298 -56.8546> 224 102<93.8944 172.621> 474.387 32.1504<76.8914 297.982>
+Flags: W
+HStem: 139 47<279.22 312.781> 235.242 4.0918<277.555 284.937>
+VStem: 117.775 34.4932<177.924 218.162> 272 48<145.704 178.781>
 AnchorPoint: "Anchor-4" 219 125 basechar 0
 AnchorPoint: "Anchor-3" 87 324 basechar 0
 AnchorPoint: "Anchor-2" 185 0 basechar 0
@@ -29412,7 +29405,7 @@ AnchorPoint: "Anchor-0" 348 314 basechar 0
 LayerCount: 2
 Fore
 Refer: 271 1508 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 275 -351 2
+Refer: 415 1468 N 1 0 0 1 295 -319 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E5 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB47 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05E7 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -29780,16 +29773,16 @@ Encoding: 64326 64326 275
 Width: 306
 GlyphClass: 2
 Flags: W
-HStem: 532 104<31.0465 96.9535>
-VStem: 13 102<544.894 623.621> 249.148 31.3779<196.749 313.595> 304.49 37.0098<486.936 542.396> 390.346 32.8779<421.876 545.737>
-AnchorPoint: "Anchor-4" 64 532 basechar 0
+HStem: -235.327 39.2129<-94.7053 -24.9922> 83.2422 30.4961<91.5322 174.071> 374.179 42.0303<46.6228 185.898> 422 47<124.22 157.781>
+VStem: 117 48<428.704 461.781>
+AnchorPoint: "Anchor-4" 140 396 basechar 0
 AnchorPoint: "Anchor-3" -75 653 basechar 0
 AnchorPoint: "Anchor-2" 161 0 basechar 0
 AnchorPoint: "Anchor-0" 283 653 basechar 0
 LayerCount: 2
 Fore
 Refer: 274 1510 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 64 100 2
+Refer: 415 1468 N 1 0 0 1 140 -36 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" quotesingle dx=220 dy=0 dh=220 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" quotedbl dx=220 dy=0 dh=220 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB30 dx=420 dy=0 dh=420 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -29899,8 +29892,8 @@ Encoding: 64327 64327 277
 Width: 582
 GlyphClass: 2
 Flags: W
-HStem: 126 104<58.0465 123.953> 529.514 31.8657<136.23 163.916 166.217 284.719>
-VStem: 40 102<138.894 217.621> 181.539 29.5645<122.547 299.809>
+HStem: 98.9395 25.1191<239.07 351.166> 106.647 45.3838<165.715 200.13> 340 47<19.2197 52.7808> 395.243 28.5771<178.005 355.725>
+VStem: 12 48<346.704 379.781>
 AnchorPoint: "Anchor-4" 91 126 basechar 0
 AnchorPoint: "Anchor-3" 189 239 basechar 0
 AnchorPoint: "Anchor-2" 247 0 basechar 0
@@ -29908,7 +29901,7 @@ AnchorPoint: "Anchor-0" 352 301 basechar 0
 LayerCount: 2
 Fore
 Refer: 276 1511 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 91 -306 2
+Refer: 415 1468 N 1 0 0 1 35 -118 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB34 dx=-120 dy=0 dh=-120 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05D4 dx=-120 dy=0 dh=-120 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB38 dx=-140 dy=0 dh=-140 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -30029,9 +30022,9 @@ StartChar: uniFB48
 Encoding: 64328 64328 279
 Width: 502
 GlyphClass: 2
-Flags: HW
-HStem: 394.456 28.3379<63.9141 206.211> 570 104<47.0465 112.953>
-VStem: 29 102<582.894 661.621> 261.565 30.1572<93.3341 183.487>
+Flags: W
+HStem: -2.71973 21G<393.351 442.11> 567.2 39.5205<43.5498 339.157> 602.719 50.5193<76.1229 109.234>
+VStem: 69 47.3562<609.925 645.479> 393.351 48.7598<-2.71973 516.679>
 AnchorPoint: "Anchor-4" 80 570 basechar 0
 AnchorPoint: "Anchor-3" -26 817 basechar 0
 AnchorPoint: "Anchor-2" 113 0 basechar 0
@@ -30039,7 +30032,7 @@ AnchorPoint: "Anchor-0" 263 817 basechar 0
 LayerCount: 2
 Fore
 Refer: 278 1512 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 80 138 2
+Refer: 415 1468 S 0.986587 0 0 1.07488 91.6915 110.424 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" space dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB34 dx=-80 dy=0 dh=-80 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -30069,7 +30062,7 @@ GlyphClass: 2
 Flags: W
 AnchorPoint: "Anchor-4" 30.5879 489.916 basechar 0
 AnchorPoint: "Anchor-3" 96.5693 310.903 basechar 0
-AnchorPoint: "Anchor-2" 145.833 398.624 basechar 0
+AnchorPoint: "Anchor-2" 134.988 396.94 basechar 0
 AnchorPoint: "Anchor-0" 383.071 473.725 basechar 0
 LayerCount: 2
 Fore
@@ -30077,40 +30070,40 @@ SplineSet
 258.008789062 -0.2138671875 m 0,0,1
  262 1 262 1 265.58203125 7.1728515625 c 0,2,3
  270 17 270 17 262.798828125 26.078125 c 0,4,5
- 255 34 255 34 236.829101562 38.080078125 c 0,6,7
- 209 43 209 43 185.180664062 52.8994140625 c 0,8,9
- 145 69 145 69 134.091796875 91.2822265625 c 0,10,11
- 100 166 100 166 95 198 c 0,12,13
- 84 265 84 265 86 300 c 0,14,15
- 87 325 87 325 98 359 c 128,-1,16
- 109 393 109 393 113.844726562 409.68359375 c 0,17,18
- 115 414 115 414 142.553710938 406.303710938 c 0,19,20
- 172 397 172 397 204.838867188 401.1171875 c 0,21,22
- 238 405 238 405 264.283203125 420.057617188 c 0,23,24
- 288 433 288 433 308.306640625 457.23046875 c 0,25,26
- 322 474 322 474 330.954101562 487.935546875 c 0,27,28
- 348 515 348 515 345.12109375 541.061523438 c 0,29,30
- 342 569 342 569 315 600 c 0,31,32
- 291 627 291 627 250.0625 637.497070312 c 0,33,34
- 201 649 201 649 172.95703125 630.647460938 c 0,35,36
- 138 607 138 607 113.762695312 565.536132812 c 0,37,38
- 86.9843134251 518.414191156 86.9843134251 518.414191156 55 392 c 0,39,40
- 34 310 34 310 49.2529296875 186.341796875 c 0,41,42
- 50.4241165207 177.557895626 50.4241165207 177.557895626 79.7529296875 111.341796875 c 0,43,44
- 94 79 94 79 135.252929688 46.341796875 c 0,45,46
- 173 17 173 17 230.168945312 2.052734375 c 0,47,48
+ 254 35 254 35 236.829101562 38.080078125 c 0,6,7
+ 201 44 201 44 185.180664062 52.8994140625 c 0,8,9
+ 148 73 148 73 134.091796875 91.2822265625 c 0,10,11
+ 106 128 106 128 95 198 c 0,12,13
+ 83 271 83 271 84.9609375 300.170898438 c 0,14,15
+ 87 352 87 352 89 359 c 0,16,17
+ 100 408 100 408 103 408 c 0,18,19
+ 123 406 123 406 131.708984375 404.620117188 c 0,20,21
+ 173 398 173 398 204.838867188 401.1171875 c 0,22,23
+ 238 405 238 405 264.283203125 420.057617188 c 0,24,25
+ 288 433 288 433 308.306640625 457.23046875 c 0,26,27
+ 322 474 322 474 330.954101562 487.935546875 c 0,28,29
+ 347 513 347 513 345.12109375 541.061523438 c 0,30,31
+ 344 566 344 566 313 610 c 0,32,33
+ 289 645 289 645 256 646.5 c 0,34,35
+ 190 649 190 649 167 628 c 0,36,37
+ 128 591 128 591 99 532 c 0,38,39
+ 71 474 71 474 65 452 c 0,40,41
+ 39 357 39 357 39 292 c 0,42,43
+ 39 206 39 206 79.7529296875 111.341796875 c 0,44,45
+ 94 79 94 79 135.252929688 46.341796875 c 0,46,47
+ 173 17 173 17 230.168945312 2.052734375 c 0,48,49
  250 -3 250 -3 258.008789062 -0.2138671875 c 0,0,1
-135.759765625 445.572265625 m 0,49,50
- 131 448 131 448 127.677734375 453.041015625 c 0,51,52
- 125 456 125 456 123.916015625 462.729492188 c 0,53,54
- 123 467 123 467 122.828125 468.142578125 c 0,55,56
- 132 546 132 546 138 554 c 0,57,58
- 186 614 186 614 218.508789062 611.596679688 c 0,59,60
- 272 608 272 608 293.39453125 581.297851562 c 0,61,62
- 314 555 314 555 312.698242188 528.0625 c 1,63,64
- 294 475 294 475 244.7421875 446.077148438 c 0,65,66
- 218 430 218 430 195.778320312 428.4453125 c 0,67,68
- 173 427 173 427 135.759765625 445.572265625 c 0,49,50
+176 429 m 0,50,51
+ 160 431 160 431 143 432 c 0,52,53
+ 109 434 109 434 115 452 c 0,54,55
+ 123 477 123 477 132 502 c 0,56,57
+ 147 543 147 543 163 567.5 c 0,58,59
+ 189.453631285 606.078212291 189.453631285 606.078212291 218 611 c 0,60,61
+ 247 616 247 616 289 586 c 0,62,63
+ 307.568153397 571.837849104 307.568153397 571.837849104 315 523 c 1,64,65
+ 288 469 288 469 259 451 c 0,66,67
+ 227 431 227 431 195.778320312 428.4453125 c 0,68,69
+ 190 428 190 428 176 429 c 0,50,51
 EndSplineSet
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB3E dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -30143,20 +30136,20 @@ EndChar
 
 StartChar: uniFB2A
 Encoding: 64298 64298 281
-Width: 362
+Width: 370
 GlyphClass: 2
-Flags: HW
-HStem: 584 108<607.501 683.014>
-VStem: 144.679 46.6755<308.258 535.353> 214.804 52.6777<12.5716 73.3967> 591 108<600.501 676.014>
+Flags: W
+HStem: 682 48<299.219 332.781>
+VStem: 292 48<689.219 722.781>
 AnchorPoint: "Anchor-4" 308 126 basechar 0
 AnchorPoint: "Anchor-3" 175 447 basechar 0
 AnchorPoint: "Anchor-2" 228 0 basechar 0
-AnchorPoint: "Anchor-1" 525 348 basechar 0
+AnchorPoint: "Anchor-1" 197 416 basechar 0
 AnchorPoint: "Anchor-0" 351 329 basechar 0
 LayerCount: 2
 Fore
 Refer: 280 1513 N 1 0 0 1 0 0 3
-Refer: 403 1473 N 1 0 0 1 645 -39 2
+Refer: 403 1473 N 1 0 0 1 317 29 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB3E dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05DE dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -30188,20 +30181,20 @@ EndChar
 
 StartChar: uniFB2B
 Encoding: 64299 64299 282
-Width: 362
+Width: 370
 GlyphClass: 2
-Flags: HW
-HStem: 583 108<141.501 217.014>
-VStem: 125 108<599.501 675.014> 144.679 46.6755<308.258 535.353> 214.804 52.6777<12.5716 73.3967>
+Flags: W
+HStem: 658 47<83.2197 116.781>
+VStem: 76 48<665.219 698.296>
 AnchorPoint: "Anchor-4" 308 126 basechar 0
 AnchorPoint: "Anchor-3" 175 447 basechar 0
 AnchorPoint: "Anchor-2" 228 0 basechar 0
-AnchorPoint: "Anchor-1" 525 348 basechar 0
+AnchorPoint: "Anchor-1" 121 612 basechar 0
 AnchorPoint: "Anchor-0" 351 329 basechar 0
 LayerCount: 2
 Fore
 Refer: 280 1513 N 1 0 0 1 0 0 3
-Refer: 417 1474 N 1 0 0 1 179 -40 2
+Refer: 417 1474 S 1 0 0 1 99 4 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB3E dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05DE dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -30233,21 +30226,21 @@ EndChar
 
 StartChar: uniFB2C
 Encoding: 64300 64300 283
-Width: 362
+Width: 370
 GlyphClass: 2
-Flags: HW
-HStem: 354 104<455.047 520.953> 620 108<603.501 679.014>
-VStem: 144.679 46.6755<308.258 535.353> 214.804 52.6777<12.5716 73.3967> 437 102<366.894 445.621> 587 108<636.501 712.014>
-AnchorPoint: "Anchor-4" 308 126 basechar 0
-AnchorPoint: "Anchor-3" 175 447 basechar 0
-AnchorPoint: "Anchor-2" 228 0 basechar 0
-AnchorPoint: "Anchor-1" 525 348 basechar 0
-AnchorPoint: "Anchor-0" 351 329 basechar 0
+Flags: W
+HStem: 504 47<188.22 221.781> 702 48<267.219 300.781>
+VStem: 181 48<510.704 543.781> 260 48<709.219 742.781>
+AnchorPoint: "Anchor-4" 412 838 basechar 0
+AnchorPoint: "Anchor-3" 295 419 basechar 0
+AnchorPoint: "Anchor-2" 84 428 basechar 0
+AnchorPoint: "Anchor-1" 77 228 basechar 0
+AnchorPoint: "Anchor-0" 199 17 basechar 0
 LayerCount: 2
 Fore
-Refer: 280 1513 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 488 -78 2
-Refer: 403 1473 N 1 0 0 1 641 -3 2
+Refer: 280 1513 N 1 0 0 1 0 16 3
+Refer: 415 1468 N 1 0 0 1 204 46 2
+Refer: 403 1473 N 1 0 0 1 285 49 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB3E dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05DE dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -30279,21 +30272,21 @@ EndChar
 
 StartChar: uniFB2D
 Encoding: 64301 64301 284
-Width: 362
+Width: 370
 GlyphClass: 2
-Flags: HW
-HStem: 338 104<439.047 504.953> 599 108<149.501 225.014>
-VStem: 133 108<615.501 691.014> 144.679 46.6755<308.258 535.353> 214.804 52.6777<12.5716 73.3967> 421 102<350.894 429.621>
+Flags: W
+HStem: 496 47<204.22 237.781> 634 47<79.2197 112.781>
+VStem: 72 48<641.219 674.296> 197 48<502.704 535.781>
 AnchorPoint: "Anchor-4" 308 126 basechar 0
-AnchorPoint: "Anchor-3" 175 447 basechar 0
+AnchorPoint: "Anchor-3" 99 567 basechar 0
 AnchorPoint: "Anchor-2" 228 0 basechar 0
-AnchorPoint: "Anchor-1" 525 348 basechar 0
+AnchorPoint: "Anchor-1" 273 480 basechar 0
 AnchorPoint: "Anchor-0" 351 329 basechar 0
 LayerCount: 2
 Fore
 Refer: 280 1513 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 472 -94 2
-Refer: 417 1474 N 1 0 0 1 187 -24 2
+Refer: 415 1468 N 1 0 0 1 220 38 2
+Refer: 417 1474 N 1 0 0 1 95 -20 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB3E dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05DE dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -30325,20 +30318,20 @@ EndChar
 
 StartChar: uniFB49
 Encoding: 64329 64329 285
-Width: 362
+Width: 370
 GlyphClass: 2
-Flags: HW
-HStem: 342 104<451.047 516.953>
-VStem: 144.679 46.6755<308.258 535.353> 214.804 52.6777<12.5716 73.3967> 433 102<354.894 433.621>
+Flags: W
+HStem: 248 47<208.22 241.781>
+VStem: 201 48<254.704 287.781>
 AnchorPoint: "Anchor-4" 308 126 basechar 0
 AnchorPoint: "Anchor-3" 175 447 basechar 0
 AnchorPoint: "Anchor-2" 228 0 basechar 0
-AnchorPoint: "Anchor-1" 525 348 basechar 0
-AnchorPoint: "Anchor-0" 351 329 basechar 0
+AnchorPoint: "Anchor-1" 265 228 basechar 0
+AnchorPoint: "Anchor-0" 370 371 basechar 0
 LayerCount: 2
 Fore
-Refer: 280 1513 N 1 0 0 1 0 0 3
-Refer: 415 1468 N 1 0 0 1 484 -90 2
+Refer: 280 1513 N 0.954114 0 0 1 15.8454 0 3
+Refer: 415 1468 N 1 0 0 1 224 -210 2
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" comma dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uniFB3E dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Horizontal Kerning in Hebrew lookup 2 subtable" uni05DE dx=-30 dy=0 dh=-30 dv=0 dx=0 dy=0 dh=0 dv=0
@@ -30709,7 +30702,7 @@ StartChar: uniFB4A
 Encoding: 64330 64330 287
 Width: 563
 GlyphClass: 2
-Flags: HW
+Flags: W
 HStem: -6.86328 0.248047<73.2129 73.9639> -6.86328 47.0898<73.2129 129.668> 294 104<229.047 294.953> 473.851 50.5361<186.497 246.108> 509.566 43.3848<218.129 366.721>
 VStem: 133.438 53.3184<524.608 579.365> 141.832 44.665<34.717 255.719 265.506 484.7 524.387 580.37> 150.286 36.2109<35.9356 402.319> 211 102<306.894 385.621> 370.897 53.1025<267.386 503.771> 388.998 54.4053<1.49876 269.084>
 AnchorPoint: "Anchor-4" 214 158 basechar 0
@@ -62584,7 +62577,7 @@ EndChar
 
 StartChar: itilde
 Encoding: 297 297 582
-Width: 238
+Width: 254
 Flags: W
 HStem: 471 20G<146 160.5> 530 62<47.7344 318.878> 537 47.5<45.1094 179.482 185.549 321.823>
 VStem: 28 77<4.89893 117.271> 45 277<539.167 582.477>
@@ -62594,7 +62587,6 @@ LayerCount: 2
 Fore
 Refer: 462 732 N 1 0 0 0.987097 -16 -24.7871 2
 Refer: 154 305 N 1 0 0 1 0 0 3
-Validated: 1
 EndChar
 
 StartChar: Itilde
@@ -62883,7 +62875,7 @@ EndChar
 
 StartChar: uni021F
 Encoding: 543 543 593
-Width: 577
+Width: 533
 Flags: W
 HStem: -5 83<100.311 196.424> 408 83<252.028 332.785> 534 180 681 20G<446.5 470.5>
 VStem: 7 84<86.2274 198.023> 173 314<683 701> 316.5 51.5<-1.47217 106.932> 343 75<293.984 402.673>
@@ -62893,7 +62885,6 @@ LayerCount: 2
 Fore
 Refer: 151 104 N 1 0 0 1 0 0 2
 Refer: 459 711 N 1 0 0 1 149 120 2
-Validated: 1
 EndChar
 
 StartChar: uniFFE0
@@ -63329,7 +63320,7 @@ EndChar
 
 StartChar: uni0271
 Encoding: 625 625 599
-Width: 796
+Width: 793
 Flags: W
 HStem: 392 99<335.972 394.675 618.713 684.681>
 VStem: 96 85<291.422 472.354> 400 76<262.458 390.043> 674 81<208.901 391.513>
@@ -63397,22 +63388,23 @@ SplineSet
  159 98 159 98 114 32 c 0,90,91
  89 -5 89 -5 75 -5 c 0,0,1
 EndSplineSet
-Validated: 33
 EndChar
 
 StartChar: uni0273
 Encoding: 627 627 600
-Width: 844
+Width: 768
 Flags: W
-HStem: -205.933 67.9326<549.111 658.335>
-VStem: 85.2773 88.0859<38.5716 374.126> 85.7305 79.6406<427.491 532.734> 425.692 86.3076<-89.3354 394.484>
+HStem: -200.933 67.9326<518.111 627.335>
+VStem: 54.2773 88.0859<43.5716 379.126> 54.7305 79.6406<432.491 537.734> 394.692 86.3076<-84.3354 399.484>
 TtInstrs:
 SVTCA[y-axis]
 PUSHB_1
- 2
-MDAP[rnd]
-PUSHB_1
  153
+MDAP[rnd]
+PUSHB_2
+ 2
+ 155
+SHP[rp1]
 SHP[rp1]
 PUSHB_1
  131
@@ -63429,7 +63421,7 @@ PUSHB_2
  30
 MIRP[rp0,min,rnd,black]
 PUSHB_2
- 90
+ 88
  75
 MIRP[rp0,min,rnd,black]
 PUSHB_1
@@ -63439,72 +63431,58 @@ PUSHB_1
  45
 SRP0
 PUSHB_1
- 26
+ 18
 MDRP[rp0,min,rnd,grey]
-PUSHB_1
- 16
-SHP[rp2]
 PUSHB_2
- 117
- 76
+ 121
+ 30
 MIRP[rp0,min,rnd,black]
-PUSHB_3
- 119
- 123
- 125
-SHP[rp2]
-SHP[rp2]
-SHP[rp2]
 PUSHB_1
- 117
+ 121
 SRP0
 PUSHB_1
  158
 MDRP[rp0,rnd,white]
 PUSHB_2
- 90
+ 88
  66
 SRP1
 SRP2
-PUSHB_4
+PUSHB_3
  57
  56
- 93
  97
-DEPTH
-SLOOP
+IP
+IP
 IP
 PUSHB_2
- 26
+ 18
  45
 SRP1
 SRP2
-PUSHB_4
- 40
+PUSHB_3
  43
  100
  108
-DEPTH
-SLOOP
+IP
+IP
 IP
 PUSHB_1
- 117
+ 121
 SRP1
-PUSHB_3
+PUSHB_2
  7
  6
- 27
-IP
 IP
 IP
 SVTCA[y-axis]
 PUSHB_2
  131
- 2
+ 153
 SRP1
 SRP2
 PUSHB_3
- 4
+ 1
  7
  0
 IP
@@ -63513,97 +63491,96 @@ IP
 IUP[y]
 IUP[x]
 EndTTInstrs
-AnchorPoint: "Anchor-2" 424.309 233.404 basechar 0
-AnchorPoint: "Anchor-0" 512.309 487.404 basechar 0
+AnchorPoint: "Anchor-2" 393.309 238.404 basechar 0
+AnchorPoint: "Anchor-0" 481.309 492.404 basechar 0
 LayerCount: 2
 Fore
 SplineSet
-641.697265625 -205.2265625 m 0,0,1
- 614 -207 614 -207 609.979492188 -205.932617188 c 0,2,3
- 558.881370943 -196.920913962 558.881370943 -196.920913962 541 -185 c 0,4,5
- 514 -168 514 -168 503.231445312 -162.737304688 c 0,6,7
- 497.608054806 -157.816837995 497.608054806 -157.816837995 479.497070312 -136.478515625 c 0,8,9
- 478 -135 478 -135 475 -131 c 0,10,11
- 458 -111 458 -111 444.782226562 -85.2802734375 c 0,12,13
- 437 -70 437 -70 423.693359375 -23.9140625 c 0,14,15
- 416 4 416 4 425.470703125 120.377929688 c 0,16,17
- 426 127 426 127 425.692382812 154.435546875 c 0,18,19
- 425 181 425 181 425.459960938 193.044921875 c 0,20,21
- 425 224 425 224 424.6796875 255.380859375 c 0,22,23
- 424 285 424 285 424.4140625 286.729492188 c 0,24,25
- 424 288 424 288 424.13671875 293.645507812 c 0,26,27
- 422 344 422 344 413.763671875 369.814453125 c 0,28,29
- 407 392 407 392 400.846679688 400.385742188 c 0,30,31
- 384 425 384 425 366.720703125 432.068359375 c 0,32,33
- 348 440 348 440 329.342773438 440.353515625 c 0,34,35
- 317 440 317 440 304.6328125 437.447265625 c 0,36,37
- 269 429 269 429 207.720703125 399.138671875 c 0,38,39
- 183 387 183 387 181.081054688 385.219726562 c 0,40,41
- 178 381 178 381 175.733398438 379.786132812 c 0,42,43
- 175 379 175 379 174.266601562 376.237304688 c 2,44,-1
- 173.36328125 374.125976562 l 1,45,-1
- 173.365234375 215.973632812 l 2,46,47
- 173 57 173 57 172.998046875 55.6865234375 c 0,48,49
- 171 48 171 48 167.525390625 42.6943359375 c 0,50,51
- 164 38 164 38 160.790039062 35.736328125 c 0,52,53
- 146 24 146 24 124.328125 24.1796875 c 0,54,55
- 92 24 92 24 88.8505859375 38.4609375 c 0,56,57
- 88 42 88 42 84.91796875 45.970703125 c 0,58,59
- 83 49 83 49 83.630859375 55.2578125 c 0,60,61
- 84 61 84 61 83.9521484375 60.869140625 c 0,62,63
- 83 62 83 62 84.2607421875 223.447265625 c 0,64,65
- 86 385 86 385 85.27734375 391.872070312 c 0,66,67
- 85 394 85 394 85.73046875 403.809570312 c 2,68,-1
- 85.73046875 413.000976562 l 1,69,-1
- 81.701171875 425.405273438 l 2,70,71
- 79 441 79 441 72.138671875 456.942382812 c 0,72,73
- 70 462 70 462 70.306640625 465.53515625 c 0,74,75
- 67 493 67 493 71.6865234375 520.475585938 c 0,76,77
- 73 530 73 530 75.8994140625 533.740234375 c 0,78,79
- 81 538 81 538 102.450195312 539.390625 c 0,80,81
- 137 541 137 541 148.655273438 538.409179688 c 0,82,83
- 157 536 157 536 161.337890625 532.854492188 c 0,84,85
- 165 529 165 529 165.133789062 524.7578125 c 0,86,87
- 165 523 165 523 165.37109375 515.267578125 c 0,88,89
- 165 507 165 507 165.040039062 502.211914062 c 0,90,91
- 163 477 163 477 162.436523438 461.702148438 c 0,92,93
- 161 445 161 445 162.330078125 439.67578125 c 0,94,95
- 163 432 163 432 163.928710938 430.045898438 c 2,96,-1
- 164.244140625 427.491210938 l 1,97,-1
- 166.094726562 426.4765625 l 2,98,99
- 173.980161172 421.364579435 173.980161172 421.364579435 176.705078125 416.092773438 c 2,100,-1
- 177.4375 414.67578125 l 1,101,-1
- 179.397460938 414.775390625 l 2,102,103
- 182 415 182 415 184.469726562 415.975585938 c 128,-1,104
- 187 417 187 417 208.260742188 427.241210938 c 0,105,106
- 316 480 316 480 318.596679688 481.29296875 c 0,107,108
- 335 488 335 488 357.729492188 491.329101562 c 0,109,110
- 400 497 400 497 426.073242188 487.075195312 c 0,111,112
- 450 477 450 477 468.2578125 455.415039062 c 0,113,114
- 484 436 484 436 494.0078125 408.528320312 c 0,115,116
- 511 363 511 363 512.59375 324.993164062 c 0,117,118
- 515 264 515 264 514 256 c 0,119,120
- 512.506666667 250.026666667 512.506666667 250.026666667 512 172 c 2,121,122
- 515 72 515 72 511 18 c 0,123,124
- 509 -11 509 -11 509 -14 c 0,125,126
- 513 -69 513 -69 524 -90 c 0,127,128
- 535 -110 535 -110 564 -125 c 0,129,130
- 591 -139 591 -139 621 -138 c 0,131,132
- 626 -138 626 -138 668.3359375 -109.303710938 c 0,133,134
- 692 -93 692 -93 697.811523438 -89.810546875 c 0,135,136
- 708 -85 708 -85 714.817382812 -85.5634765625 c 0,137,138
- 720 -86 720 -86 725.375976562 -86.693359375 c 0,139,140
- 740 -91 740 -91 746.791015625 -99.5517578125 c 0,141,142
- 750 -104 750 -104 753.134765625 -107.217773438 c 0,143,144
- 764 -124 764 -124 760.02734375 -141.502929688 c 0,145,146
- 757 -156 757 -156 740.24609375 -173.181640625 c 0,147,148
- 731 -183 731 -183 718.30859375 -189.743164062 c 0,149,150
- 704 -198 704 -198 700.102539062 -198.670898438 c 0,151,152
- 672 -205 672 -205 662.2734375 -204.975585938 c 0,153,154
- 660 -205 660 -205 652.029296875 -205.212890625 c 0,155,156
- 644 -206 644 -206 641.697265625 -205.2265625 c 0,0,1
+610.697265625 -200.2265625 m 0,0,1
+ 583 -202 583 -202 578.979492188 -200.932617188 c 0,2,3
+ 527.881835938 -191.920898438 527.881835938 -191.920898438 510 -180 c 0,4,5
+ 483 -163 483 -163 472.231445312 -157.737304688 c 0,6,7
+ 466.608398438 -152.81640625 466.608398438 -152.81640625 448.497070312 -131.478515625 c 0,8,9
+ 447 -130 447 -130 444 -126 c 0,10,11
+ 427 -106 427 -106 413.782226562 -80.2802734375 c 0,12,13
+ 406 -65 406 -65 392.693359375 -18.9140625 c 0,14,15
+ 385 9 385 9 394.470703125 125.377929688 c 0,16,17
+ 395 132 395 132 394.692382812 159.435546875 c 0,18,19
+ 394 186 394 186 394.459960938 198.044921875 c 0,20,21
+ 394 229 394 229 393.6796875 260.380859375 c 0,22,23
+ 393 290 393 290 393.4140625 291.729492188 c 0,24,25
+ 393 293 393 293 393.13671875 298.645507812 c 0,26,27
+ 391 349 391 349 382.763671875 374.814453125 c 0,28,29
+ 376 397 376 397 369.846679688 405.385742188 c 0,30,31
+ 353 430 353 430 335.720703125 437.068359375 c 0,32,33
+ 317 445 317 445 298.342773438 445.353515625 c 0,34,35
+ 286 445 286 445 273.6328125 442.447265625 c 0,36,37
+ 238 434 238 434 176.720703125 404.138671875 c 0,38,39
+ 152 392 152 392 150.081054688 390.219726562 c 0,40,41
+ 147 386 147 386 144.733398438 384.786132812 c 0,42,43
+ 144 384 144 384 143.266601562 381.237304688 c 2,44,-1
+ 142.36328125 379.125976562 l 1,45,-1
+ 142.365234375 220.973632812 l 2,46,47
+ 142 62 142 62 141.998046875 60.6865234375 c 0,48,49
+ 140 53 140 53 136.525390625 47.6943359375 c 0,50,51
+ 133 43 133 43 129.790039062 40.736328125 c 0,52,53
+ 115 29 115 29 93.328125 29.1796875 c 0,54,55
+ 61 29 61 29 57.8505859375 43.4609375 c 0,56,57
+ 57 47 57 47 53.91796875 50.970703125 c 0,58,59
+ 52 54 52 54 52.630859375 60.2578125 c 0,60,61
+ 53 66 53 66 52.9521484375 65.869140625 c 0,62,63
+ 52 67 52 67 53.2607421875 228.447265625 c 0,64,65
+ 55 390 55 390 54.27734375 396.872070312 c 0,66,67
+ 54 399 54 399 54.73046875 408.809570312 c 2,68,-1
+ 54.73046875 418.000976562 l 1,69,-1
+ 50.701171875 430.405273438 l 2,70,71
+ 48 446 48 446 41.138671875 461.942382812 c 0,72,73
+ 39 467 39 467 39.306640625 470.53515625 c 0,74,75
+ 36 498 36 498 40.6865234375 525.475585938 c 0,76,77
+ 42 535 42 535 44.8994140625 538.740234375 c 0,78,79
+ 50 543 50 543 71.4501953125 544.390625 c 0,80,81
+ 106 546 106 546 117.655273438 543.409179688 c 0,82,83
+ 126 541 126 541 130.337890625 537.854492188 c 0,84,85
+ 134 534 134 534 134.133789062 529.7578125 c 0,86,87
+ 134 528 134 528 134.37109375 520.267578125 c 0,88,89
+ 134 512 134 512 134.040039062 507.211914062 c 0,90,91
+ 132 482 132 482 131.436523438 466.702148438 c 0,92,93
+ 130 450 130 450 131.330078125 444.67578125 c 0,94,95
+ 132 437 132 437 132.928710938 435.045898438 c 2,96,-1
+ 133.244140625 432.491210938 l 1,97,-1
+ 135.094726562 431.4765625 l 2,98,99
+ 142.98046875 426.364257812 142.98046875 426.364257812 145.705078125 421.092773438 c 2,100,-1
+ 146.4375 419.67578125 l 1,101,-1
+ 148.397460938 419.775390625 l 2,102,103
+ 151 420 151 420 153.469726562 420.975585938 c 128,-1,104
+ 156 422 156 422 177.260742188 432.241210938 c 0,105,106
+ 285 485 285 485 287.596679688 486.29296875 c 0,107,108
+ 304 493 304 493 326.729492188 496.329101562 c 0,109,110
+ 369 502 369 502 395.073242188 492.075195312 c 0,111,112
+ 419 482 419 482 437.2578125 460.415039062 c 0,113,114
+ 453 441 453 441 463.0078125 413.528320312 c 0,115,116
+ 480 368 480 368 481.59375 329.993164062 c 0,117,118
+ 484 269 484 269 483 261 c 0,119,120
+ 481.506835938 255.026367188 481.506835938 255.026367188 481 177 c 2,121,122
+ 484 77 484 77 480 23 c 0,123,124
+ 478 -6 478 -6 478 -9 c 0,125,126
+ 482 -64 482 -64 493 -85 c 0,127,128
+ 504 -105 504 -105 533 -120 c 0,129,130
+ 560 -134 560 -134 590 -133 c 0,131,132
+ 595 -133 595 -133 637.3359375 -104.303710938 c 0,133,134
+ 661 -88 661 -88 666.811523438 -84.810546875 c 0,135,136
+ 677 -80 677 -80 683.817382812 -80.5634765625 c 0,137,138
+ 689 -81 689 -81 694.375976562 -81.693359375 c 0,139,140
+ 709 -86 709 -86 715.791015625 -94.5517578125 c 0,141,142
+ 719 -99 719 -99 722.134765625 -102.217773438 c 0,143,144
+ 733 -119 733 -119 729.02734375 -136.502929688 c 0,145,146
+ 726 -151 726 -151 709.24609375 -168.181640625 c 0,147,148
+ 700 -178 700 -178 687.30859375 -184.743164062 c 0,149,150
+ 673 -193 673 -193 669.102539062 -193.670898438 c 0,151,152
+ 641 -200 641 -200 631.2734375 -199.975585938 c 0,153,154
+ 629 -200 629 -200 621.029296875 -200.212890625 c 0,155,156
+ 613 -201 613 -201 610.697265625 -200.2265625 c 0,0,1
 EndSplineSet
-Validated: 33
 EndChar
 
 StartChar: uni019E
@@ -63638,25 +63615,24 @@ SplineSet
  426 490 426 490 429 491 c 0,28,29
  466 504 466 504 495 472 c 0,30,31
  515 450 515 450 520 423 c 0,32,33
- 537 337 537 337 521 235 c 0,34,35
- 465 -107 465 -107 465 -107 c 0,36,37
- 449 -192 449 -192 423 -187 c 0,38,39
- 366 -176 366 -176 379 -143 c 0,40,41
- 400 -87 400 -87 447 216 c 0,42,43
- 459 293 459 293 450.5 349 c 0,44,45
- 444 392 444 392 425 393 c 0,46,47
- 416 393 416 393 406 388 c 0,48,49
- 378.767676768 374.383838384 378.767676768 374.383838384 339 308 c 2,50,51
- 224 114 224 114 212 96 c 0,52,53
- 199 76 199 76 163 35.5 c 128,-1,54
+ 533 361 533 361 521 235 c 0,34,35
+ 501 28 501 28 465 -107 c 0,36,37
+ 443 -190 443 -190 440 -190 c 0,38,39
+ 370 -167 370 -167 392 -86 c 0,40,41
+ 427 43 427 43 447 216 c 0,42,43
+ 457 306 457 306 450.5 349 c 128,-1,44
+ 444 392 444 392 425 393 c 0,45,46
+ 416 393 416 393 406 388 c 0,47,48
+ 378.329447542 373.652306133 378.329447542 373.652306133 339 308 c 2,49,50
+ 224 114 224 114 212 96 c 0,51,52
+ 199 76 199 76 163 35.5 c 128,-1,53
  127 -5 127 -5 120 -5 c 0,0,1
 EndSplineSet
-Validated: 33
 EndChar
 
 StartChar: uni0272
 Encoding: 626 626 602
-Width: 728
+Width: 708
 Flags: W
 HStem: -192.487 64.8662<43.0371 197.228> -185.825 68.0332<43.0371 197.172> 455.415 42.1631<433.983 533.856>
 VStem: 215.567 93.8301<437.472 455.922 457.967 532.513> 230.576 76.3936<-112.517 395.712> 568.699 89.4873<150.619 419.975>
@@ -63810,93 +63786,92 @@ AnchorPoint: "Anchor-0" 365.036 458.245 basechar 0
 LayerCount: 2
 Fore
 SplineSet
-213.2109375 -195.838867188 m 4,0,1
- 207.37890625 -195.502929688 207.37890625 -195.502929688 194.926757812 -194.528320312 c 4,2,3
- 179.857421875 -193.349609375 179.857421875 -193.349609375 157.317382812 -192.974609375 c 4,4,5
- 136.311523438 -192.627929688 136.311523438 -192.627929688 129.775390625 -192.487304688 c 4,6,7
- 128.452148438 -192.458007812 128.452148438 -192.458007812 122.000976562 -192.3203125 c 132,-1,8
- 115.549804688 -192.181640625 115.549804688 -192.181640625 112.071289062 -192.107421875 c 4,9,10
- 79.76171875 -191.416992188 79.76171875 -191.416992188 72.357421875 -190.90234375 c 4,11,12
- 60.2900390625 -190.063476562 60.2900390625 -190.063476562 51.5087890625 -185.825195312 c 4,13,14
- 42.5185546875 -181.489257812 42.5185546875 -181.489257812 39.291015625 -173.8671875 c 4,15,16
- 37.1806640625 -168.88671875 37.1806640625 -168.88671875 37.7607421875 -155.977539062 c 4,17,18
- 38.8681640625 -131.228515625 38.8681640625 -131.228515625 42.9404296875 -124.504882812 c 4,19,20
- 45.9853515625 -119.4765625 45.9853515625 -119.4765625 55.240234375 -117.791992188 c 4,21,22
- 59.71875 -116.9765625 59.71875 -116.9765625 69.06640625 -117.788085938 c 4,23,24
- 73.3427734375 -118.16015625 73.3427734375 -118.16015625 86.9599609375 -119.592773438 c 4,25,26
- 155.653320312 -126.8203125 155.653320312 -126.8203125 181.15625 -127.62109375 c 4,27,28
- 190.1875 -127.90625 190.1875 -127.90625 193.704101562 -127.671875 c 6,29,-1
- 197.227539062 -127.438476562 l 5,30,-1
- 198.069335938 -126.598632812 l 6,31,32
- 204.125976562 -120.544921875 204.125976562 -120.544921875 215.29296875 -105.1875 c 4,33,34
- 217.260742188 -102.48046875 217.260742188 -102.48046875 218.971679688 -97.923828125 c 4,35,36
- 223.5234375 -85.8017578125 223.5234375 -85.8017578125 224.54296875 -75.3408203125 c 4,37,38
- 228.047851562 -39.431640625 228.047851562 -39.431640625 229.75 1.7568359375 c 4,39,40
- 231.684570312 48.6220703125 231.684570312 48.6220703125 231.255859375 130.239257812 c 4,41,42
- 230.442382812 284.6796875 230.442382812 284.6796875 230.576171875 411.984375 c 6,43,-1
- 230.598632812 433.618164062 l 5,44,-1
- 226.635742188 442.92578125 l 6,45,46
- 217.309570312 464.828125 217.309570312 464.828125 215.869140625 472.10546875 c 4,47,48
- 214.626953125 478.381835938 214.626953125 478.381835938 215.567382812 498.8671875 c 132,-1,49
- 216.508789062 519.353515625 216.508789062 519.353515625 218.318359375 525.4765625 c 4,50,51
- 219.65234375 529.985351562 219.65234375 529.985351562 229.6875 531.66015625 c 132,-1,52
- 239.723632812 533.3359375 239.723632812 533.3359375 267.71484375 533.720703125 c 4,53,54
- 290.192382812 534.03125 290.192382812 534.03125 301.04296875 530.428710938 c 4,55,56
- 308.252929688 528.034179688 308.252929688 528.034179688 309.5234375 521.467773438 c 4,57,58
- 310.375 517.061523438 310.375 517.061523438 309.397460938 503.6015625 c 4,59,60
- 307.5234375 477.78125 307.5234375 477.78125 305.920898438 462.796875 c 6,61,-1
- 305.397460938 457.890625 l 5,62,-1
- 306.064453125 455.921875 l 6,63,64
- 307.49609375 451.694335938 307.49609375 451.694335938 308.641601562 442.459960938 c 4,65,66
- 309.193359375 438.00390625 309.193359375 438.00390625 309.8046875 437.454101562 c 4,67,68
- 310.974609375 436.404296875 310.974609375 436.404296875 313.040039062 436.400390625 c 4,69,70
- 314.74609375 436.3984375 314.74609375 436.3984375 325.663085938 439.19140625 c 4,71,72
- 349.55078125 445.305664062 349.55078125 445.305664062 372.904296875 453.3671875 c 4,73,74
- 385.325195312 457.65625 385.325195312 457.65625 425.788085938 473.629882812 c 4,75,76
- 465.0078125 489.109375 465.0078125 489.109375 472.076171875 490.994140625 c 4,77,78
- 492.918945312 496.552734375 492.918945312 496.552734375 519.990234375 497.578125 c 4,79,80
- 538.465820312 498.27734375 538.465820312 498.27734375 547.756835938 497.202148438 c 4,81,82
- 572.82421875 494.29296875 572.82421875 494.29296875 593.521484375 481.395507812 c 4,83,84
- 605.775390625 473.759765625 605.775390625 473.759765625 615.518554688 462.627929688 c 4,85,86
- 632.2109375 443.556640625 632.2109375 443.556640625 642.647460938 414.639648438 c 4,87,88
- 653.416015625 384.806640625 653.416015625 384.806640625 657 342 c 4,89,90
- 658.48046875 324.3125 658.48046875 324.3125 658.186523438 300.6640625 c 4,91,92
- 657.903320312 277.798828125 657.903320312 277.798828125 655.842773438 249.053710938 c 4,93,94
- 653.180664062 211.916992188 653.180664062 211.916992188 653.178710938 171.1171875 c 6,95,-1
- 653.178710938 153.49609375 l 5,96,-1
- 652.354492188 150.619140625 l 6,97,98
- 648.14453125 135.907226562 648.14453125 135.907226562 636.750976562 121.890625 c 4,99,100
- 618.79296875 99.796875 618.79296875 99.796875 597.853515625 104.254882812 c 4,101,102
- 585.483398438 106.88671875 585.483398438 106.88671875 578.321289062 117.403320312 c 4,103,104
- 569.8671875 129.815429688 569.8671875 129.815429688 566.745117188 145.953125 c 4,105,106
- 564.607421875 157.010742188 564.607421875 157.010742188 564.837890625 172.059570312 c 4,107,108
- 565.002929688 182.819335938 565.002929688 182.819335938 567.420898438 207.353515625 c 4,109,110
- 568.704101562 220.361328125 568.704101562 220.361328125 568.69921875 238.294921875 c 4,111,112
- 568.69921875 253.365234375 568.69921875 253.365234375 568.35546875 267.0625 c 132,-1,113
- 568.016601562 280.612304688 568.016601562 280.612304688 568.0078125 294.016601562 c 4,114,115
- 567.973632812 346.668945312 567.973632812 346.668945312 564.071289062 370.538085938 c 4,116,117
- 560.114257812 394.737304688 560.114257812 394.737304688 552.080078125 410.877929688 c 4,118,119
- 537.896484375 439.366210938 537.896484375 439.366210938 507.552734375 450.036132812 c 4,120,121
- 490.803710938 455.926757812 490.803710938 455.926757812 468.2578125 455.415039062 c 4,122,123
- 456.8125 455.155273438 456.8125 455.155273438 445.837890625 451.965820312 c 4,124,125
- 432.012695312 447.947265625 432.012695312 447.947265625 389.3359375 430.715820312 c 4,126,127
- 355.497070312 417.051757812 355.497070312 417.051757812 333.674804688 408.711914062 c 4,128,129
- 314.524414062 401.390625 314.524414062 401.390625 310.961914062 396.849609375 c 6,130,-1
- 310.0703125 395.711914062 l 5,131,-1
- 309.793945312 390.250976562 l 6,132,133
- 309.517578125 384.74609375 309.517578125 384.74609375 309.045898438 375.723632812 c 4,134,135
- 307.9453125 354.619140625 307.9453125 354.619140625 307.25390625 330.51953125 c 4,136,137
- 306.881835938 317.607421875 306.881835938 317.607421875 306.969726562 280.236328125 c 4,138,139
- 307.198242188 184.053710938 307.198242188 184.053710938 306.602539062 176.048828125 c 4,140,141
- 303.65234375 136.47265625 303.65234375 136.47265625 305.688476562 56.9921875 c 4,142,143
- 307.353515625 -7.9404296875 307.353515625 -7.9404296875 305.194335938 -39.8232421875 c 4,144,145
- 300.249023438 -112.833984375 300.249023438 -112.833984375 272.732421875 -161.899414062 c 4,146,147
- 270.768554688 -165.40234375 270.768554688 -165.40234375 269.05078125 -168.524414062 c 4,148,149
- 264.552734375 -176.6953125 264.552734375 -176.6953125 259.1171875 -182.23046875 c 4,150,151
- 248.389648438 -193.151367188 248.389648438 -193.151367188 230.66796875 -195.389648438 c 4,152,153
- 222.737304688 -196.392578125 222.737304688 -196.392578125 213.2109375 -195.838867188 c 4,0,1
+213.2109375 -195.838867188 m 0,0,1
+ 207.37890625 -195.502929688 207.37890625 -195.502929688 194.926757812 -194.528320312 c 0,2,3
+ 179.857421875 -193.349609375 179.857421875 -193.349609375 157.317382812 -192.974609375 c 0,4,5
+ 136.311523438 -192.627929688 136.311523438 -192.627929688 129.775390625 -192.487304688 c 0,6,7
+ 128.452148438 -192.458007812 128.452148438 -192.458007812 122.000976562 -192.3203125 c 128,-1,8
+ 115.549804688 -192.181640625 115.549804688 -192.181640625 112.071289062 -192.107421875 c 0,9,10
+ 79.76171875 -191.416992188 79.76171875 -191.416992188 72.357421875 -190.90234375 c 0,11,12
+ 60.2900390625 -190.063476562 60.2900390625 -190.063476562 51.5087890625 -185.825195312 c 0,13,14
+ 42.5185546875 -181.489257812 42.5185546875 -181.489257812 39.291015625 -173.8671875 c 0,15,16
+ 37.1806640625 -168.88671875 37.1806640625 -168.88671875 37.7607421875 -155.977539062 c 0,17,18
+ 38.8681640625 -131.228515625 38.8681640625 -131.228515625 42.9404296875 -124.504882812 c 0,19,20
+ 45.9853515625 -119.4765625 45.9853515625 -119.4765625 55.240234375 -117.791992188 c 0,21,22
+ 59.71875 -116.9765625 59.71875 -116.9765625 69.06640625 -117.788085938 c 0,23,24
+ 73.3427734375 -118.16015625 73.3427734375 -118.16015625 86.9599609375 -119.592773438 c 0,25,26
+ 155.653320312 -126.8203125 155.653320312 -126.8203125 181.15625 -127.62109375 c 0,27,28
+ 190.1875 -127.90625 190.1875 -127.90625 193.704101562 -127.671875 c 2,29,-1
+ 197.227539062 -127.438476562 l 1,30,-1
+ 198.069335938 -126.598632812 l 2,31,32
+ 204.125976562 -120.544921875 204.125976562 -120.544921875 215.29296875 -105.1875 c 0,33,34
+ 217.260742188 -102.48046875 217.260742188 -102.48046875 218.971679688 -97.923828125 c 0,35,36
+ 223.5234375 -85.8017578125 223.5234375 -85.8017578125 224.54296875 -75.3408203125 c 0,37,38
+ 228.047851562 -39.431640625 228.047851562 -39.431640625 229.75 1.7568359375 c 0,39,40
+ 231.684570312 48.6220703125 231.684570312 48.6220703125 231.255859375 130.239257812 c 0,41,42
+ 230.442382812 284.6796875 230.442382812 284.6796875 230.576171875 411.984375 c 2,43,-1
+ 230.598632812 433.618164062 l 1,44,-1
+ 226.635742188 442.92578125 l 2,45,46
+ 217.309570312 464.828125 217.309570312 464.828125 215.869140625 472.10546875 c 0,47,48
+ 214.626953125 478.381835938 214.626953125 478.381835938 215.567382812 498.8671875 c 128,-1,49
+ 216.508789062 519.353515625 216.508789062 519.353515625 218.318359375 525.4765625 c 0,50,51
+ 219.65234375 529.985351562 219.65234375 529.985351562 229.6875 531.66015625 c 128,-1,52
+ 239.723632812 533.3359375 239.723632812 533.3359375 267.71484375 533.720703125 c 0,53,54
+ 290.192382812 534.03125 290.192382812 534.03125 301.04296875 530.428710938 c 0,55,56
+ 308.252929688 528.034179688 308.252929688 528.034179688 309.5234375 521.467773438 c 0,57,58
+ 310.375 517.061523438 310.375 517.061523438 309.397460938 503.6015625 c 0,59,60
+ 307.5234375 477.78125 307.5234375 477.78125 305.920898438 462.796875 c 2,61,-1
+ 305.397460938 457.890625 l 1,62,-1
+ 306.064453125 455.921875 l 2,63,64
+ 307.49609375 451.694335938 307.49609375 451.694335938 308.641601562 442.459960938 c 0,65,66
+ 309.193359375 438.00390625 309.193359375 438.00390625 309.8046875 437.454101562 c 0,67,68
+ 310.974609375 436.404296875 310.974609375 436.404296875 313.040039062 436.400390625 c 0,69,70
+ 314.74609375 436.3984375 314.74609375 436.3984375 325.663085938 439.19140625 c 0,71,72
+ 349.55078125 445.305664062 349.55078125 445.305664062 372.904296875 453.3671875 c 0,73,74
+ 385.325195312 457.65625 385.325195312 457.65625 425.788085938 473.629882812 c 0,75,76
+ 465.0078125 489.109375 465.0078125 489.109375 472.076171875 490.994140625 c 0,77,78
+ 492.918945312 496.552734375 492.918945312 496.552734375 519.990234375 497.578125 c 0,79,80
+ 538.465820312 498.27734375 538.465820312 498.27734375 547.756835938 497.202148438 c 0,81,82
+ 572.82421875 494.29296875 572.82421875 494.29296875 593.521484375 481.395507812 c 0,83,84
+ 605.775390625 473.759765625 605.775390625 473.759765625 615.518554688 462.627929688 c 0,85,86
+ 632.2109375 443.556640625 632.2109375 443.556640625 642.647460938 414.639648438 c 0,87,88
+ 653.416015625 384.806640625 653.416015625 384.806640625 657 342 c 0,89,90
+ 658.48046875 324.3125 658.48046875 324.3125 658.186523438 300.6640625 c 0,91,92
+ 657.903320312 277.798828125 657.903320312 277.798828125 655.842773438 249.053710938 c 0,93,94
+ 653.180664062 211.916992188 653.180664062 211.916992188 653.178710938 171.1171875 c 2,95,-1
+ 653.178710938 153.49609375 l 1,96,-1
+ 652.354492188 150.619140625 l 2,97,98
+ 648.14453125 135.907226562 648.14453125 135.907226562 636.750976562 121.890625 c 0,99,100
+ 618.79296875 99.796875 618.79296875 99.796875 597.853515625 104.254882812 c 0,101,102
+ 585.483398438 106.88671875 585.483398438 106.88671875 578.321289062 117.403320312 c 0,103,104
+ 569.8671875 129.815429688 569.8671875 129.815429688 566.745117188 145.953125 c 0,105,106
+ 564.607421875 157.010742188 564.607421875 157.010742188 564.837890625 172.059570312 c 0,107,108
+ 565.002929688 182.819335938 565.002929688 182.819335938 567.420898438 207.353515625 c 0,109,110
+ 568.704101562 220.361328125 568.704101562 220.361328125 568.69921875 238.294921875 c 0,111,112
+ 568.69921875 253.365234375 568.69921875 253.365234375 568.35546875 267.0625 c 128,-1,113
+ 568.016601562 280.612304688 568.016601562 280.612304688 568.0078125 294.016601562 c 0,114,115
+ 567.973632812 346.668945312 567.973632812 346.668945312 564.071289062 370.538085938 c 0,116,117
+ 560.114257812 394.737304688 560.114257812 394.737304688 552.080078125 410.877929688 c 0,118,119
+ 537.896484375 439.366210938 537.896484375 439.366210938 507.552734375 450.036132812 c 0,120,121
+ 490.803710938 455.926757812 490.803710938 455.926757812 468.2578125 455.415039062 c 0,122,123
+ 456.8125 455.155273438 456.8125 455.155273438 445.837890625 451.965820312 c 0,124,125
+ 432.012695312 447.947265625 432.012695312 447.947265625 389.3359375 430.715820312 c 0,126,127
+ 355.497070312 417.051757812 355.497070312 417.051757812 333.674804688 408.711914062 c 0,128,129
+ 314.524414062 401.390625 314.524414062 401.390625 310.961914062 396.849609375 c 2,130,-1
+ 310.0703125 395.711914062 l 1,131,-1
+ 309.793945312 390.250976562 l 2,132,133
+ 309.517578125 384.74609375 309.517578125 384.74609375 309.045898438 375.723632812 c 0,134,135
+ 307.9453125 354.619140625 307.9453125 354.619140625 307.25390625 330.51953125 c 0,136,137
+ 306.881835938 317.607421875 306.881835938 317.607421875 306.969726562 280.236328125 c 0,138,139
+ 307.198242188 184.053710938 307.198242188 184.053710938 306.602539062 176.048828125 c 0,140,141
+ 303.65234375 136.47265625 303.65234375 136.47265625 305.688476562 56.9921875 c 0,142,143
+ 307.353515625 -7.9404296875 307.353515625 -7.9404296875 305.194335938 -39.8232421875 c 0,144,145
+ 300.249023438 -112.833984375 300.249023438 -112.833984375 272.732421875 -161.899414062 c 0,146,147
+ 270.768554688 -165.40234375 270.768554688 -165.40234375 269.05078125 -168.524414062 c 0,148,149
+ 264.552734375 -176.6953125 264.552734375 -176.6953125 259.1171875 -182.23046875 c 0,150,151
+ 248.389648438 -193.151367188 248.389648438 -193.151367188 230.66796875 -195.389648438 c 0,152,153
+ 222.737304688 -196.392578125 222.737304688 -196.392578125 213.2109375 -195.838867188 c 0,0,1
 EndSplineSet
-Validated: 33
 EndChar
 
 StartChar: uni0400
@@ -70874,7 +70849,6 @@ LayerCount: 2
 Fore
 Refer: 154 305 N 1 0 0 1 0 0 2
 Refer: 420 776 N 1 0 0 1 -42 62 2
-Validated: 1
 EndChar
 
 StartChar: uni0458
