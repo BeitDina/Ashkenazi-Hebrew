@@ -8,7 +8,9 @@ Also Official Aramaic Font of writing around 330-260 BCE preserved in Israel and
 Also Ancient Aramaic Font with Ancient Aramaic artistic influences (cca. 700-550 BCE) 
 Also Imperial Aramaic Font with Early Imperial Aramaic artistic influences (cca. 950-650 BCE)
 +
-![Sample]()
+![Sample](https://github.com/BeitDina/Ashkenazi-Hebrew/blob/21cd4769c0c6c9d630f96982be416d88d2928c1b/Documentation/TOPN_080_13122026_040226.jpg)
+![Sample](https://github.com/BeitDina/Ashkenazi-Hebrew/blob/21cd4769c0c6c9d630f96982be416d88d2928c1b/Documentation/TOPN_081_13122026_040324.jpg)
+![Sample](https://github.com/BeitDina/Ashkenazi-Hebrew/blob/21cd4769c0c6c9d630f96982be416d88d2928c1b/Documentation/TOPN_082_13122026_041518.jpg)
 +
 Created with FontForge 20230101 at Fri Jul 24 05:03:14 2026 by Florin Ciprian Bodin aka orynider @ github.com/beitdina/early-aramaic original based on Cardo with SIL Open Font License, \nand some glyphs based on Noto Imperial Aramaic and Noto Samaritan made by The Not Noto Project Authors (https://github.com/notofonts/imperial-aramaic) and some portions of font metrics are based on GNU-GPL version and MIT License of Keter Aram Tzova by Yoram Knat 
 who used Hebrew OpenType Layout logic copyright (c) 2003 & 2007, Ralph Hancock & John Hudson.\n \nThis layout logic for Biblical Hebrew is open source software under the MIT License; for details  contact copyright holders at <license@tiro.com>, \nSome syriac glyphs are under Copyright 2022 by The Noto Project Authors (https://github.com/notofonts/syriac)\n\nAlso Sans Early-Syriac is under Copyright (C) 2026 by BeitDina.NET Team (https://github.com/beitdina/early-syriac), and 2023 by The Noto Project Authors (https://github.com/notofonts/syriac).
